@@ -1,0 +1,23 @@
+[project]
+name = "royal-mail-delivery-office-finder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Paw", email = "paw@pawrequest.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+  "urllib3 (>=2.1.0,<3.0.0)",
+  "python-dateutil (>=2.8.2)",
+  "pydantic (>=2)",
+  "typing-extensions (>=4.7.1)",
+]
+
+
+[project.scripts]
+royal-mail-delivery-office-finder = "royal_mail_delivery_office_finder:main"
+
+[build-system]
+requires = ["uv_build>=0.8.22,<0.9.0"]
+build-backend = "uv_build"
